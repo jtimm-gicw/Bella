@@ -1,0 +1,34 @@
+h1{
+    font-size: 50px;
+    text-align: center;
+}
+
+section{
+    border:solid whitesmoke 6px; /* Makes a border*/
+    border-radius: 10px; /* rounds the border corners */
+    margin: 20px; /* makes space outside the box */
+   padding: 10px; /* makes space inside the box */
+}
+
+img{
+    width: 500px;
+    height: 500px;
+}
+
+#panda {
+    width: 500px;
+    height: 300px;
+}
+
+.nav-links {
+  display: flex;  /* Turns the container into a flexbox */
+  justify-content: center; /* Centers the links horizontally */
+  list-style: none; /* Removes default bullet points */
+  padding: 0;
+  margin: 0;
+  gap: 20px;   /* Adds equal spacing between your links */
+}
+
+nav a {
+    /* text-decoration: none; */
+}
