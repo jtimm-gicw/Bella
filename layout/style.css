@@ -1,0 +1,667 @@
+/*
+===============================================================
+BELL'S CSS LAYOUT PRACTICE
+===============================================================
+
+/* =============================================================
+   BASIC PAGE STYLES
+   ============================================================= */
+
+
+/*
+This changes the whole page.
+
+margin: 0;
+Removes the browser's extra space around the page.
+
+font-family:
+Chooses the style of letters we want to use.
+
+background-color:
+Changes the color behind everything.
+
+These are common things to do to a webpage.
+*/
+
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+}
+
+
+
+/* =============================================================
+   HEADER
+   ============================================================= */
+
+/*
+This styles the header at the top of the page.
+
+padding:
+Adds space INSIDE the header.
+
+text-align:
+Moves the text toward the center.
+
+background-color:
+Gives the header its own background.
+
+Headers are often made to stand out from the rest
+of the page.
+*/
+
+
+#page-header {
+  padding: 25px;
+  text-align: center;
+  background-color: #222;
+  color: white;
+}
+
+
+
+/* =============================================================
+   NAVIGATION LIST
+   ============================================================= */
+
+/*
+Normally, a list puts each item underneath the previous item.
+
+Try this first to see the normal list layout.
+
+list-style:
+Removes the little dots from the list.
+
+padding:
+Removes extra space around the list.
+
+This style is often used for website menus.
+*/
+
+
+.main-nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+
+
+/*
+INLINE EXAMPLE
+
+display: inline-block;
+
+This tells the list items:
+"Instead of taking up the whole line, sit beside each other
+when there is enough room."
+
+Navigation menus often use this idea.
+*/
+
+
+.main-nav li {
+  display: inline-block;
+  margin: 5px;
+}
+
+
+
+/*
+This changes how the navigation links look.
+
+text-decoration: none;
+Removes the underline.
+
+padding:
+Gives each link some breathing room.
+
+background-color:
+Makes each link look a little like a button.
+
+Links and navigation menus commonly use these styles.
+*/
+
+
+.main-nav a {
+  display: inline-block;
+  padding: 10px 15px;
+  color: white;
+  text-decoration: none;
+  background-color: #555;
+}
+
+
+
+/* =============================================================
+   MAIN CONTENT
+   ============================================================= */
+
+/*
+This gives the main part of the page a maximum width.
+
+max-width:
+Stops the content from becoming extremely wide.
+
+margin: auto;
+Centers the whole main area.
+
+This is very common on websites so text does not stretch
+all the way across a giant screen.
+*/
+
+
+#main-content {
+  max-width: 1100px;
+  margin: auto;
+}
+
+
+
+/* =============================================================
+   SECTION
+   ============================================================= */
+
+/*
+A section groups related information together.
+
+This adds space around each section and gives it a white
+background.
+
+Sections are often used to separate parts of a webpage.
+*/
+
+
+.content-section {
+  margin: 20px;
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
+}
+
+
+
+/* =============================================================
+   DIV CONTAINER
+   ============================================================= */
+
+/*
+A div is a simple container.
+
+The border helps us SEE the div while we are learning.
+
+Try turning this rule on and off.
+*/
+
+
+#photo-container {
+  border: 3px dashed #888;
+  padding: 15px;
+}
+
+
+
+/* =============================================================
+   ARTICLES / PHOTO CARDS
+   ============================================================= */
+
+/*
+Each article is being used like a little "card."
+
+display: block;
+means each article normally takes up its own line.
+
+width:
+Controls how wide the card can be.
+
+margin:
+Adds space around the card.
+
+This is a common way to create cards for blog posts,
+products, pictures, and other content.
+*/
+
+
+.photo-card {
+  display: block;
+  width: 90%;
+  margin: 20px auto;
+  padding: 15px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  background-color: white;
+}
+
+
+
+/* =============================================================
+   ARTICLE IMAGE
+   ============================================================= */
+
+/*
+width: 100%;
+Makes the picture fill the available card width.
+
+height: auto;
+Keeps the picture from getting squished.
+
+This is a very common way to make pictures fit inside
+a card.
+*/
+
+
+.photo-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+
+/* =============================================================
+   FLEXBOX
+   ============================================================= */
+
+/*
+FLEXBOX is a way to arrange boxes in a row or column.
+
+Think of it like putting toys into a row.
+
+display: flex;
+Turns the container into a flexbox.
+
+flex-wrap: wrap;
+Lets the boxes move to another row when there is not
+enough room.
+
+gap:
+Adds space between the boxes.
+
+Try turning this rule ON.
+*/
+
+
+#photo-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+
+
+/*
+This changes how wide each photo card is when using FLEXBOX.
+
+flex:
+Tells the cards how much room they should try to use.
+
+Try changing 1 to 2 or 3 and see what happens!
+
+Real websites use flexbox for things like:
+- Navigation menus
+- Rows of cards
+- Buttons
+- Toolbars
+- Page sections
+*/
+
+
+.photo-card {
+  flex: 2;
+  min-width: 250px;
+}
+
+
+
+/* =============================================================
+   FLEXBOX: CENTERING
+   ============================================================= */
+
+/*
+justify-content:
+Controls how items are placed from left to right.
+
+Here, "center" moves the boxes toward the middle.
+
+This is useful when you want a group of things centered.
+*/
+
+/*
+#layout-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+*/
+
+
+/*
+align-items:
+Controls where items sit from top to bottom.
+
+"center" puts them in the middle.
+
+Try changing center to flex-start or flex-end.
+*/
+
+/*
+#layout-container {
+  display: flex;
+  align-items: center;
+}
+*/
+
+
+/* =============================================================
+   GRID
+   ============================================================= */
+
+/*
+GRID is another way to arrange boxes.
+
+Think of a checkerboard.
+
+grid-template-columns:
+Tells the browser how many columns we want.
+
+repeat(3, 1fr):
+Means "make 3 columns and share the space."
+
+gap:
+Adds space between the rows and columns.
+
+Grid is commonly used for:
+- Photo galleries
+- Product pages
+- Dashboards
+- Card layouts
+*/
+
+/*
+#photo-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+*/
+
+
+/*
+This makes the cards fit nicely inside the grid.
+
+margin: 0;
+Removes the extra margin because GRID already uses gap
+to create space.
+*/
+
+/*
+.photo-card {
+  width: auto;
+  margin: 0;
+}
+*/
+
+
+/* =============================================================
+   SIMPLE BLOCK LAYOUT
+   ============================================================= */
+
+/*
+BLOCK elements normally stack on top of each other.
+
+display: block;
+means:
+"Take up the available line and start the next item below."
+
+This is the normal behavior of many HTML elements.
+*/
+
+/*
+.layout-box {
+  display: block;
+  margin: 10px;
+  padding: 20px;
+  border: 2px solid black;
+}
+*/
+
+
+/* =============================================================
+   INLINE-BLOCK LAYOUT
+   ============================================================= */
+
+/*
+INLINE-BLOCK lets boxes sit beside each other.
+
+It is useful for small groups of things where you want
+items to sit next to one another.
+
+Try turning this ON and compare it with BLOCK above.
+
+Important:
+If both rules are turned on, the rule that appears later
+in the CSS file can change what you see.
+*/
+
+/*
+.layout-box {
+  display: inline-block;
+  width: 25%;
+  margin: 10px;
+  padding: 20px;
+  border: 2px solid black;
+  vertical-align: top;
+}
+*/
+
+
+/* =============================================================
+   GRID FOR THE PRACTICE BOXES
+   ============================================================= */
+
+/*
+Here we use GRID on the three practice boxes.
+
+Try changing 3 to 2:
+
+grid-template-columns: repeat(2, 1fr);
+
+Now there will be two columns instead of three.
+*/
+
+/*
+#layout-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+*/
+
+
+/* =============================================================
+   FOOTER
+   ============================================================= */
+
+/*
+The footer is the bottom part of the page.
+
+padding:
+Adds space inside it.
+
+text-align:
+Centers the words.
+
+background-color:
+Gives it a different background.
+
+Footers commonly contain website information,
+contact links, or copyright information.
+*/
+
+/*
+#page-footer {
+  padding: 25px;
+  text-align: center;
+  background-color: #222;
+  color: white;
+}
+*/
+
+
+/* =============================================================
+   BUTTON #1 — SHAPE AND COLOR
+   ============================================================= */
+
+/*
+This changes the button's basic shape and colors.
+
+border: none;
+Removes the normal border.
+
+padding:
+Makes the button bigger.
+
+border-radius:
+Rounds the corners.
+
+background-color:
+Changes the button color.
+
+color:
+Changes the words.
+
+Buttons commonly use these styles to make them easier
+to notice and click.
+*/
+
+/*
+#top-button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 20px;
+  background-color: orange;
+  color: white;
+}
+*/
+
+
+/* =============================================================
+   BUTTON #2 — SHADOW
+   ============================================================= */
+
+/*
+box-shadow:
+Adds a shadow behind the button.
+
+Think of it like making the button look like it is
+slightly above the page.
+
+Shadows are often used on buttons and cards.
+*/
+
+/*
+#intro-button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  background-color: blue;
+  color: white;
+  box-shadow: 4px 4px 8px #999;
+}
+*/
+
+
+/* =============================================================
+   BUTTON #3 — SIZE
+   ============================================================= */
+
+/*
+width:
+Controls how wide the button is.
+
+height:
+Controls how tall the button is.
+
+font-size:
+Controls how large the words are.
+
+Try changing the numbers!
+
+Different button sizes can be used to show which
+buttons are more important.
+*/
+
+/*
+#layout-section button {
+  width: 150px;
+  height: 50px;
+  font-size: 18px;
+}
+*/
+
+
+/* =============================================================
+   EXTRA BUTTON PRACTICE
+   ============================================================= */
+
+/*
+You can use the same class or ID idea to give buttons
+different appearances.
+
+Here we make all buttons look like they are ready
+to be clicked.
+*/
+
+/*
+button {
+  cursor: pointer;
+  font-weight: bold;
+}
+*/
+
+
+/* =============================================================
+   HOVER EFFECT
+   ============================================================= */
+
+/*
+:hover means:
+"Do this when the mouse is sitting over the element."
+
+Here the button gets slightly bigger.
+
+This is a fun way to make websites feel interactive.
+
+Try it!
+*/
+
+/*
+button:hover {
+  transform: scale(1.05);
+}
+*/
+
+
+/* =============================================================
+   YOUR CHALLENGE
+   =============================================================
+
+   Try these experiments:
+
+   1. Turn on BLOCK for .layout-box.
+   2. Turn it off and turn on INLINE-BLOCK.
+   3. Turn on FLEXBOX for #photo-container.
+   4. Turn FLEXBOX off.
+   5. Turn on GRID for #photo-container.
+   6. Change 3 columns to 2 columns.
+   7. Change the button colors.
+   8. Make a button rounder.
+   9. Make a button bigger.
+   10. Change the space between cards.
+
+   There is no "wrong" answer here.
+
+   The goal is to experiment and SEE what CSS does!
+===============================================================
+*/

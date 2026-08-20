@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bella's CSS Layout Practice</title>
+
+  <!-- This connects our HTML page to our CSS file. -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- =========================================================
+       HEADER
+       The header is the top part of a webpage.
+       It often contains a title, logo, or navigation menu.
+       ========================================================= -->
+  <header id="page-header">
+
+    <h1>Bella's CSS Layout Practice</h1>
+
+    <!-- NAV = navigation.
+         A nav usually contains links that help people move
+         around a website. -->
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">My Photos</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- BUTTON #1
+         This button is inside the header. -->
+    <button id="top-button">Click Me!</button>
+
+  </header>
+
+
+  <!-- =========================================================
+       MAIN
+       The main tag holds the most important content on the page.
+       ========================================================= -->
+  <main id="main-content">
+
+    <!-- A SECTION is a group of related content.
+         Think of it like putting similar things into a box. -->
+    <section id="intro-section" class="content-section">
+
+      <h2>Welcome!</h2>
+
+      <p>
+        This page is a CSS playground. Try changing the CSS file
+        and see what happens!
+      </p>
+
+      <p>
+        You can turn styles on and off by removing and adding
+        the /* and */ around a CSS rule.
+      </p>
+
+      <!-- BUTTON #2
+           This button is inside a section. -->
+      <button id="intro-button">Click Me!</button>
+
+    </section>
+
+
+    <!-- =========================================================
+         PHOTO SECTION
+         This section contains our pictures.
+         ========================================================= -->
+    <section id="photo-section" class="content-section">
+
+      <h2>My Colorful Photos</h2>
+
+      <!-- DIV = a simple container.
+           Divs are useful when we want to group things together
+           so we can style or arrange them with CSS. -->
+      <div id="photo-container" class="photo-container">
+
+        <!-- ARTICLE = a piece of content that can stand on its own.
+             These articles could represent cards, blog posts,
+             news stories, or individual pieces of information. -->
+
+        <article id="orange-card" class="photo-card">
+          <img
+            src="https://placehold.co/600x400/orange/white"
+            alt="Orange placeholder picture"
+          >
+
+          <h3>Orange</h3>
+
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Curabitur vitae lorem sed libero commodo tincidunt.
+          </p>
+        </article>
+
+
+        <article id="green-card" class="photo-card">
+          <img
+            src="https://placehold.co/600x400/green/white"
+            alt="Green placeholder picture"
+          >
+
+          <h3>Green</h3>
+
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Curabitur vitae lorem sed libero commodo tincidunt.
+          </p>
+        </article>
+
+
+        <article id="blue-card" class="photo-card">
+          <img
+            src="https://placehold.co/300x100/blue/white"
+            alt="Blue placeholder picture"
+          >
+
+          <h3>Blue</h3>
+
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Curabitur vitae lorem sed libero commodo tincidunt.
+          </p>
+        </article>
+
+
+        <article id="red-card" class="photo-card">
+          <img
+            src="https://placehold.co/300x100/red/white"
+            alt="Red placeholder picture"
+          >
+
+          <h3>Red</h3>
+
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Curabitur vitae lorem sed libero commodo tincidunt.
+          </p>
+        </article>
+
+
+        <article id="pink-card" class="photo-card">
+          <img
+            src="https://placehold.co/500x300/pink/white"
+            alt="Pink placeholder picture"
+          >
+
+          <h3>Pink</h3>
+
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Curabitur vitae lorem sed libero commodo tincidunt.
+          </p>
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================================================
+         LAYOUT PRACTICE SECTION
+         This is another section where we can experiment with
+         different CSS layout ideas.
+         ========================================================= -->
+    <section id="layout-section" class="content-section">
+
+      <h2>Let's Practice Layouts!</h2>
+
+      <!-- DIV = container for our little layout examples. -->
+      <div id="layout-container" class="layout-container">
+
+        <div id="layout-box-one" class="layout-box">
+          <h3>Box One</h3>
+          <p>I'm a box inside another box.</p>
+        </div>
+
+        <div id="layout-box-two" class="layout-box">
+          <h3>Box Two</h3>
+          <p>Try changing the CSS to move me!</p>
+        </div>
+
+        <div id="layout-box-three" class="layout-box">
+          <h3>Box Three</h3>
+          <p>CSS can arrange boxes in many ways.</p>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- =========================================================
+       FOOTER
+       The footer is usually at the bottom of a webpage.
+       It can contain a website name, copyright information,
+       contact information, or helpful links.
+       ========================================================= -->
+  <footer id="page-footer">
+
+    <h3>Bell's Practice</h3>
+
+    <p>Keep experimenting with CSS!</p>
+
+  </footer>
+
+</body>
+</html>
