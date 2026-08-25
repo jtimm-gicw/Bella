@@ -1,45 +1,179 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hobbies</title>
-</head>
-<body id="hobby-body" style="background-color: lightyellow;">
-      <header id="cool-header">
-            <h1>My hobbies</h1> 
-            <nav id="hobbies-nav"> 
-              <a href="index.html">
-                Home
-              </a>
-              <a href="about.html">
-                About
-              </a>  
-            </nav>   
-        </header>
-        <section id="section-1">
-          <article class="about_article"> ipsum dolor sit amet consectetur adipisicing elit. Omnis dolores saepe porro tenetur voluptas perferendis optio. Sapiente nam pariatur velit nisi porro. Quas aperiam iure obcaecati consequuntur iusto? Maxime, magnam?
 
-          Cupcake ipsum dolor sit amet tart tart fruitcake. Cake gummies liquorice bonbon candy dessert chocolate pastry cotton candy. Biscuit I love cookie croissant carrot cake chocolate bar candy soufflé chocolate cake. Bear claw I love sweet croissant cookie cake.
+    <title>Bella's Hobbies</title>
 
-          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptatem, doloremque!
-
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit dolorem est, voluptatem incidunt officiis iusto voluptates ducimus. Nam, ab. Nam corrupti labore quo voluptates obcaecati molestias id placeat blanditiis quidem?
-          Blanditiis pariatur aspernatur delectus voluptates unde magni ea in dicta ad numquam vero exercitationem facere commodi nemo error, maiores repudiandae sequi odio eius sint illo explicabo! Animi nisi dolores molestias?
-          Officiis alias praesentium unde repellat dolores iusto reprehenderit cupiditate! Ab doloremque nostrum similique deleniti, atque earum facere quaerat cupiditate fugiat quas dolorum accusamus quae eaque quod soluta quidem ea. Impedit?
-
-          Odit a eum nihil! Debitis quisquam quidem deserunt ea quos vero maiores porro possimus reiciendis. Provident commodi aliquid assumenda libero reiciendis laboriosam numquam repellendus eos culpa. Maxime sit ut porro!
-
-          Reprehenderit, impedit quae recusandae eveniet et explicabo sequi beatae optio corporis molestias, blanditiis maiores alias provident ab ipsa molestiae! Enim quas eius atque. Vero officia, quidem alias eum eius facilis!
-          Adipisci, quod quibusdam vero itaque quisquam atque officiis neque, cupiditate perferendis unde a fugit praesentium? Aperiam, voluptatum ut dolores corporis a asperiores ad cupiditate officia, id obcaecati sequi eaque repellat.
-          
-          Suscipit quam nihil repudiandae ut ducimus ratione, illum exercitationem magnam natus impedit. Unde optio beatae ad natus, non dolor ipsum at maiores molestias dolorum placeat sed, consequatur aperiam amet facere.
-          Tempora voluptas fugiat maxime voluptatibus, eaque laudantium earum ad quisquam sunt natus accusamus laboriosam enim vel, autem minus iusto. Sed vero tenetur minima culpa vel quos odio tempore aperiam eaque.
-          Omnis a quos modi? Rem aut incidunt, nam doloribus similique cupiditate repellat nisi dolores sit illum reprehenderit, debitis aliquam eligendi consequuntur? Quo odit doloremque est nesciunt ipsa veniam nihil illo!
-          Necessitatibus officia et esse exercitationem quos dolor praesentium blanditiis at illo corrupti veritatis aliquam, ad reprehenderit optio doloribus pariatur, beatae iusto a adipisci, sed error. Repudiandae officia dicta saepe distinctio.
-          </article>
-        </section>
-        
+    <!-- Connect the HTML page to our CSS file -->
     <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="hobbies-page">
+
+    <!-- ================================================
+         HEADER
+         ================================================ -->
+
+    <header class="site-header">
+
+        <h1>My Hobbies</h1>
+
+        <!-- Navigation links between our two pages -->
+        <nav class="main-navigation">
+
+            <a href="about.html">About</a>
+
+            <a href="hobbies.html">Hobbies</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ================================================
+         MAIN CONTENT
+         ================================================ -->
+
+    <main class="main-content">
+
+        <!-- ============================================
+             HOBBIES INTRODUCTION
+             ============================================ -->
+
+        <section class="hobbies-introduction">
+
+            <h2>Things I Like to Do</h2>
+
+            <p>
+                One of my favorite things to do is play video games.
+                Here are some of my favorite games and places I
+                would like to visit.
+            </p>
+
+        </section>
+
+
+        <!-- ============================================
+             VIDEO GAME SECTION
+             ============================================ -->
+
+        <section class="video-games-section">
+
+            <h2>My Favorite Video Games</h2>
+
+            <!--
+                We give each game the same class.
+
+                This makes it easy to use CSS to create
+                a layout such as:
+
+                    game cards in a row
+                    game cards in a grid
+                    game cards stacked vertically
+            -->
+
+            <div class="game-list">
+
+                <article class="game-card">
+
+                    <h3>Roblox</h3>
+
+                    <img
+                        class="game-image"
+                        src="img/roblox-pic.PNG"
+                        alt="Roblox game image"
+                    >
+
+                    <p>
+                        Roblox is one of my favorite games
+                        because there are many different games
+                        to play.
+                    </p>
+
+                </article>
+
+
+                <article class="game-card">
+
+                    <h3>Minecraft</h3>
+
+                    <img
+                        class="game-image"
+                        src="img/minecraft.PNG"
+                        alt="Minecraft game image"
+                    >
+
+                    <p>
+                        Minecraft lets me build, explore,
+                        and create my own world.
+                    </p>
+
+                </article>
+
+
+                <article class="game-card">
+
+                    <h3>Mario Kart</h3>
+
+                    <img
+                        class="game-image"
+                        src="img/mario-kart.PNG"
+                        alt="Mario Kart game image"
+                    >
+
+                    <p>
+                        Mario Kart is a fun racing game
+                        that I enjoy playing.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================================
+             PLACES SECTION
+             ============================================ -->
+
+        <section class="places-section">
+
+            <h2>Places I Want to Visit</h2>
+
+            <p>
+                These are some places I would like to visit
+                someday.
+            </p>
+
+            <ul class="places-list">
+
+                <li>Switzerland</li>
+
+                <li>Alaska</li>
+
+                <li>Japan</li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================================================
+         FOOTER
+         ================================================ -->
+
+    <footer class="site-footer">
+
+        <p>Created by Bella Timm</p>
+
+    </footer>
+
 </body>
+
 </html>

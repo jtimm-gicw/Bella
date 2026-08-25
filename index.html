@@ -4,76 +4,128 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bella</title>
-    <style>
-        body{
-            font-family: 'Times New Roman', Times, serif;
-        }
-    </style>
+
+    <title>About Bella</title>
+
+    <!--
+        This connects our HTML to our CSS file.
+
+        We put the <link> inside <head>.
+        This allows the browser to load our CSS before
+        displaying the page.
+    -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
-<body id="index-body" style="background-color: lightblue;">
-        <header id="index-header">
-        <h1 id="index-h1">All about me</h1> 
-            <nav id="index-nav" class="nav-links">
-              <a href="hobbies.html">
-                Hobbies
-              </a>
-              <a href="about.html">
-                About
-              </a> 
-              <a href="http://www.google.com">
-                Google
-              </a> 
-            </nav>   
-        </header>   
-   <section id="index-section">
-    <article id="index-article">
-        <p>
-            My name is Bella. I was born in Thailand, but I currently live in Portland, Oregon.
-            I am 13 years old, and my favorite hobby is playing video games.
-        </p>
-    </article>
-    
+<body class="about-page">
 
-    <img src="img/Bella-anime.PNG" alt="Anime picture of Bella">
+    <!-- ================================================
+         HEADER
+         The header contains the website title and navigation.
+         ================================================ -->
 
-    <a href="https://wwf.panda.org/discover/our_focus/wildlife_practice/profiles/mammals/giant_panda/panda/where_panda_lives_habitat/" target="_blank">
-    </a>
+    <header class="site-header">
 
-    <h3>Where do pandas live?</h3>
+        <h1>All About Bella</h1>
 
-    <img id="panda"
-        src="https://static.vecteezy.com/system/resources/thumbnails/057/162/872/small/adorable-baby-panda-cub-eating-bamboo-on-a-tree-branch-in-a-lush-green-forest-habitat-photo.jpeg"
-        alt="Cute baby panda">
-    </section>
+        <!-- Navigation links between our two pages -->
+        <nav class="main-navigation">
 
-     <section id="index-favorite-video-games">
-             <h2>my favorite video games</h2>
-        <ol>
-            <li>Roblox</li>
-                <img src="img/roblox-pic.PNG">
+            <a href="about.html">About</a>
 
-            <li>Minecraft</li>
-                <img src="img/minecraft.PNG">
+            <a href="hobbies.html">Hobbies</a>
 
-            <li>Mario Kart</li>
-                <img src="img/mario-kart.PNG">
-        </ol>
-    </section>
+        </nav>
 
-    <section id="index-places">
-        <h2>Places I want to visit</h2>
-        <ul>
-            <li>Switzerland</li>
-            <li>Alaska</li>
-            <li>Japan</li>
-        </ul>
-    </section>
+    </header>
 
-    <footer id="index-name">
-        By Bella Timm
+
+    <!-- ================================================
+         MAIN
+         The main element contains the most important
+         content on this page.
+         ================================================ -->
+
+    <main class="main-content">
+
+        <!-- ============================================
+             ABOUT SECTION
+             ============================================ -->
+
+        <section class="about-section">
+
+            <h2>About Me</h2>
+
+            <article class="about-card">
+
+                <img
+                    class="profile-image"
+                    src="img/Bella-anime.PNG"
+                    alt="Anime picture of Bella"
+                >
+
+                <div class="about-text">
+
+                    <p>
+                        My name is Bella. I was born in Thailand,
+                        but I currently live in Portland, Oregon.
+                    </p>
+
+                    <p>
+                        I am 13 years old, and my favorite hobby
+                        is playing video games.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- ============================================
+             PANDA SECTION
+             ============================================ -->
+
+        <section class="panda-section">
+
+            <h2>Where Do Pandas Live?</h2>
+
+            <p>
+                Pandas live in forests in China where they can
+                find plenty of bamboo to eat.
+            </p>
+
+            <img
+                class="panda-image"
+                src="https://static.vecteezy.com/system/resources/thumbnails/057/162/872/small/adorable-baby-panda-cub-eating-bamboo-on-a-tree-branch-in-a-lush-green-forest-habitat-photo.jpeg"
+                alt="Cute baby panda sitting on a tree branch"
+            >
+
+            <p>
+                <a
+                    href="https://wwf.panda.org/discover/our_focus/wildlife_practice/profiles/mammals/giant_panda/panda/where_panda_lives_habitat/"
+                    target="_blank"
+                >
+                    Learn more about panda habitats
+                </a>
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================================================
+         FOOTER
+         ================================================ -->
+
+    <footer class="site-footer">
+
+        <p>Created by Bella Timm</p>
+
     </footer>
-    <link rel="stylesheet" href="style.css">
+
 </body>
+
 </html>

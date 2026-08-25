@@ -327,13 +327,13 @@ Here, "center" moves the boxes toward the middle.
 This is useful when you want a group of things centered.
 */
 
-/*
+
 #layout-container {
   display: flex;
   justify-content: center;
   gap: 20px;
 }
-*/
+
 
 
 /*
@@ -345,12 +345,12 @@ Controls where items sit from top to bottom.
 Try changing center to flex-start or flex-end.
 */
 
-/*
+
 #layout-container {
   display: flex;
   align-items: center;
 }
-*/
+
 
 
 /* =============================================================
@@ -378,13 +378,13 @@ Grid is commonly used for:
 - Card layouts
 */
 
-/*
+
 #photo-container {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 }
-*/
+
 
 
 /*
@@ -395,12 +395,12 @@ Removes the extra margin because GRID already uses gap
 to create space.
 */
 
-/*
+
 .photo-card {
   width: auto;
   margin: 0;
 }
-*/
+
 
 
 /* =============================================================
@@ -417,14 +417,14 @@ means:
 This is the normal behavior of many HTML elements.
 */
 
-/*
+
 .layout-box {
   display: block;
   margin: 10px;
   padding: 20px;
   border: 2px solid black;
 }
-*/
+
 
 
 /* =============================================================
@@ -444,7 +444,7 @@ If both rules are turned on, the rule that appears later
 in the CSS file can change what you see.
 */
 
-/*
+
 .layout-box {
   display: inline-block;
   width: 25%;
@@ -453,7 +453,7 @@ in the CSS file can change what you see.
   border: 2px solid black;
   vertical-align: top;
 }
-*/
+
 
 
 /* =============================================================
@@ -470,13 +470,13 @@ grid-template-columns: repeat(2, 1fr);
 Now there will be two columns instead of three.
 */
 
-/*
+
 #layout-container {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 15px;
 }
-*/
+
 
 
 /* =============================================================
@@ -499,14 +499,14 @@ Footers commonly contain website information,
 contact links, or copyright information.
 */
 
-/*
+
 #page-footer {
   padding: 25px;
   text-align: center;
   background-color: #222;
   color: white;
 }
-*/
+
 
 
 /* =============================================================
@@ -535,7 +535,7 @@ Buttons commonly use these styles to make them easier
 to notice and click.
 */
 
-/*
+
 #top-button {
   padding: 12px 25px;
   border: none;
@@ -543,7 +543,7 @@ to notice and click.
   background-color: orange;
   color: white;
 }
-*/
+
 
 
 /* =============================================================
@@ -560,7 +560,7 @@ slightly above the page.
 Shadows are often used on buttons and cards.
 */
 
-/*
+
 #intro-button {
   padding: 12px 25px;
   border: none;
@@ -569,7 +569,7 @@ Shadows are often used on buttons and cards.
   color: white;
   box-shadow: 4px 4px 8px #999;
 }
-*/
+
 
 
 /* =============================================================
@@ -592,13 +592,13 @@ Different button sizes can be used to show which
 buttons are more important.
 */
 
-/*
+
 #layout-section button {
   width: 150px;
   height: 50px;
   font-size: 18px;
 }
-*/
+
 
 
 /* =============================================================
@@ -613,12 +613,12 @@ Here we make all buttons look like they are ready
 to be clicked.
 */
 
-/*
+
 button {
   cursor: pointer;
   font-weight: bold;
 }
-*/
+
 
 
 /* =============================================================
@@ -636,11 +636,11 @@ This is a fun way to make websites feel interactive.
 Try it!
 */
 
-/*
+
 button:hover {
   transform: scale(1.05);
 }
-*/
+
 
 
 /* =============================================================
